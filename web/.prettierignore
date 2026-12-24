@@ -1,0 +1,8 @@
+.next
+out
+node_modules
+package-lock.json
+next-env.d.ts
+public/og.png
+public/icon-512.png
+
